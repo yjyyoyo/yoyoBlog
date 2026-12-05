@@ -7,5 +7,6 @@
   "textFontFamily": "华文中宋",
   "enabledCssSnippets": [
     "fix-codeblock"
-  ]
+  ],
+  "showRibbon": true
 }
