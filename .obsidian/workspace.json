@@ -4,24 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "abb36e58286ca13f",
+        "id": "4098f4414db1b84b",
         "type": "tabs",
         "children": [
           {
-            "id": "36de912048bf7ded",
+            "id": "65aca4062bd5e4d5",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "未命名.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
+                "file": "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/0.准备.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "未命名"
+              "icon": "lucide-file",
+              "title": "0.准备"
             }
           }
         ]
@@ -184,7 +181,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 735
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -198,7 +195,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "329976786281cc7d",
+  "active": "65aca4062bd5e4d5",
   "lastOpenFiles": [
     "未命名.canvas",
     "4.常见错误/Git常见问题.md",
