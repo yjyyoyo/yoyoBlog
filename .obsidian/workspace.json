@@ -4,16 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "7ca4ab09633f84db",
+        "id": "c2d02175b17d6f91",
         "type": "tabs",
         "children": [
           {
-            "id": "e06e989cc9d8e164",
+            "id": "ae75aa6df255b0c4",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "5.多模态大模型/0.资料/中山大学pdf/Chapter1/Lecture1-2026_多模态大模型.pdf"
+                "file": "5.多模态大模型/0.资料/中山大学pdf/Chapter1/Lecture1-2026_多模态大模型.pdf",
+                "page": 44,
+                "left": -14,
+                "top": 439,
+                "zoom": 1.126037843423725
               },
               "icon": "lucide-file-text",
               "title": "Lecture1-2026_多模态大模型"
@@ -78,7 +82,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 317.5
+    "width": 317.5,
+    "collapsed": true
   },
   "right": {
     "id": "0267443e05589172",
@@ -179,8 +184,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -191,12 +195,17 @@
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "e06e989cc9d8e164",
+  "active": "ae75aa6df255b0c4",
   "lastOpenFiles": [
     "5.多模态大模型/学习指南.md",
+    "5.多模态大模型/学习路线.md",
+    "5.多模态大模型/0.资料/中山大学pdf/Chapter1/Lecture1-2026_多模态大模型.pdf",
     "5.多模态大模型/0.资料/中山大学pdf/Chapter5/Lecture12-2026_具身世界模型.pdf",
     "5.多模态大模型/0.资料/中山大学pdf/Chapter5/Lecture11-2026_多模态大模型空间推理.pdf",
     "5.多模态大模型/0.资料/中山大学pdf/Lecture11-2026_多模态大模型空间推理 - 副本.pdf",
@@ -206,7 +215,6 @@
     "5.多模态大模型/0.资料/中山大学pdf/Chapter3_4/Lecture10-2026_具身智能基础理论与应用.pdf",
     "5.多模态大模型/0.资料/中山大学pdf/Chapter3_4/Lecture9-2026_AIGC原理与应用.pdf",
     "5.多模态大模型/0.资料/中山大学pdf/Chapter3_4/Lecture8-2026_多模态模型走向真实世界.pdf",
-    "5.多模态大模型/0.资料/中山大学pdf/Chapter3_4/Lecture7-2026_多模态基础模型.pdf",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/0.准备.md",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211071143.png",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211070546.png",
