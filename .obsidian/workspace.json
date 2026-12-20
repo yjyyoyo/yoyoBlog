@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/0.准备.md",
+                "file": "5.多模态大模型/学习指南.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "0.准备"
+              "title": "学习指南"
             }
           }
         ]
@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 317.5
+    "width": 317.5,
+    "collapsed": true
   },
   "right": {
     "id": "0267443e05589172",
@@ -195,10 +196,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d25066d56e3fa6b4",
+  "active": "e06e989cc9d8e164",
   "lastOpenFiles": [
-    "未命名",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/0.准备.md",
+    "5.多模态大模型/学习指南.md",
+    "5.多模态大模型",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211071143.png",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211070546.png",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211064120.png",
@@ -231,7 +233,6 @@
     "1CSharp开发/1.0Csharp语言/Csharp知识点.md",
     "1CSharp开发/1.3零散知识/知识链接.md",
     "1CSharp开发/1.3零散知识/attachments",
-    "1CSharp开发/1.3零散知识",
     "2项目/搭建mcp调用大模型API回答的功能.md",
     "1CSharp开发/1.1WPF/1.1.0WPF知识图谱.canvas",
     "1CSharp开发/1.1WPF/1.1.0 WPF知识网络.md",
