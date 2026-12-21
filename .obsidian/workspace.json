@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "9bd60268b3329564",
+        "id": "ca06a87d4636403f",
         "type": "tabs",
         "children": [
           {
-            "id": "b10bd3519edca939",
+            "id": "cb67da91f73caee5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/0.准备.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "0.准备"
+              "title": "新标签页"
             }
           }
         ]
@@ -182,7 +178,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 594
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -199,8 +195,9 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "b10bd3519edca939",
+  "active": "cb67da91f73caee5",
   "lastOpenFiles": [
+    "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/0.准备.md",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261222063508.png",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261222063420.png",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261222063328.png",
@@ -216,7 +213,6 @@
     "5.多模态大模型/0.资料/中山大学pdf/Lecture11-2026_多模态大模型空间推理 - 副本.pdf",
     "5.多模态大模型/0.资料/中山大学pdf/Lecture12-2026_具身世界模型 - 副本.pdf",
     "5.多模态大模型/0.资料/中山大学pdf/Chapter5",
-    "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/0.准备.md",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211071143.png",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211070546.png",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211064120.png",
@@ -224,7 +220,6 @@
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211064058.png",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211063549.png",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211063259.png",
-    "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211063210.png",
     "未命名.canvas",
     "4.常见错误/Git常见问题.md",
     "0工具安装配置/0.1常用工具使用教程.md",
