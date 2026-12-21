@@ -11,16 +11,14 @@
             "id": "b10bd3519edca939",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "5.多模态大模型/0.资料/中山大学pdf/Chapter2/Lecture6-2026_思维链与价值对齐.pdf",
-                "page": 3,
-                "left": -27,
-                "top": 586,
-                "zoom": 0.5505469835726758
+                "file": "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/0.准备.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Lecture6-2026_思维链与价值对齐"
+              "icon": "lucide-file",
+              "title": "0.准备"
             }
           }
         ]
@@ -82,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 646.5
+    "width": 646.5,
+    "collapsed": true
   },
   "right": {
     "id": "0267443e05589172",
@@ -202,6 +201,7 @@
   },
   "active": "b10bd3519edca939",
   "lastOpenFiles": [
+    "5.多模态大模型/0.资料/中山大学pdf/Chapter2/Lecture6-2026_思维链与价值对齐.pdf",
     "5.多模态大模型/0.资料/中山大学pdf/Chapter2/Lecture5-2026_提示学习与上下文学习.pdf",
     "5.多模态大模型/0.资料/中山大学pdf/Chapter2/Lecture3-2026_从预训练到自监督.pdf",
     "5.多模态大模型/0.资料/中山大学pdf/Chapter1/Lecture2-2026_多模型大模型的发展与演进.pdf",
@@ -214,7 +214,6 @@
     "5.多模态大模型/0.资料/中山大学pdf/Lecture12-2026_具身世界模型 - 副本.pdf",
     "5.多模态大模型/0.资料/中山大学pdf/Chapter5",
     "5.多模态大模型/0.资料/中山大学pdf/新建文件夹",
-    "5.多模态大模型/0.资料/中山大学pdf/Chapter3_4/Lecture10-2026_具身智能基础理论与应用.pdf",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/0.准备.md",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211071143.png",
     "3.嵌入式/FreeRTOS教程-基于HAL库自带示波器项目/attachments/Pasted image 20261211070546.png",
